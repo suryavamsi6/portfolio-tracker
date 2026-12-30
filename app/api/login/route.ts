@@ -7,10 +7,6 @@ export async function GET(req: NextRequest) {
   const code = req.nextUrl.searchParams.get('code');
   const state = req.nextUrl.searchParams.get('state');
 
-  // mongoose.connect('mongodb+srv://dsuryavamsi:OYcOCydrwd9Bc400@cluster0.retjlje.mongodb.net/Portfolio?retryWrites=true', {
-  //     useNewUrlParser: true,
-  //     useUnifiedTopology: true,
-  // }).then(r => console.log("Connected!!"));
 
   // Create a schema for access tokens
 
